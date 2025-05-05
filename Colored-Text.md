@@ -1,1 +1,0 @@
-PineconeLib contains a class called `ColoredText`, which takes a piece of Text, and an int color. Pretty simple :3
