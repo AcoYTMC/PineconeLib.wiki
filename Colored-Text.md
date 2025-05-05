@@ -1,0 +1,1 @@
+PineconeLib contains a class called `ColoredText` which takes a piece of text, and an int color. The color is then applied to the text. Pretty simple :3
