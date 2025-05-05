@@ -1,0 +1,1 @@
+The mod contains a class named `EnchantUtils`, which has the ability to return an `ItemStack` enchanted with a specific enchantment, or an enchanted book with a custom enchantment. Also, pretty simple :P
