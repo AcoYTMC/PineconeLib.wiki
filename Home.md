@@ -10,6 +10,6 @@ There are several features in the mod, including:
   - [Kill effect Item (Totem-like)](https://github.com/AcoYTMC/PineconeLib/wiki/Item-Interfaces#kill-effect-item-totem-like)
   - [Undroppable Item](https://github.com/AcoYTMC/PineconeLib/wiki/Item-Interfaces#undroppable-item)
   - [Custom Hit feature Items](https://github.com/AcoYTMC/PineconeLib/wiki/Item-Interfaces#custom-hit-feature-item)
-- [Easy Colored Text]()
+- [Colored Text]()
 - [Enchantment Utilities]()
 - [(Possible) Custom Plushies]()
